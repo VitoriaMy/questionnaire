@@ -1,6 +1,6 @@
 # 活动报名问卷 汇总
 
-> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-17T23:27:58.123Z
+> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-18T04:48:22.347Z
 
 配置文件：`event-registration.json`
 
