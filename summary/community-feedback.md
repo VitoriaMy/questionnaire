@@ -1,6 +1,6 @@
 # 社区用户意见征集 汇总
 
-> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-19T18:13:54.972Z
+> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-19T21:57:40.481Z
 
 配置文件：`community-feedback.json`
 
