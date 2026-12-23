@@ -1,6 +1,6 @@
 # 功能优先级投票 汇总
 
-> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-23T17:07:36.878Z
+> 本报表由 GitHub Actions 自动构建。更新时间 (UTC): 2026-12-23T22:43:50.241Z
 
 配置文件：`feature-voting.json`
 
